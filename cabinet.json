@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "id": "jam-dayborrow-8ef95e02",
+  "title": "Dayborrow",
+  "platform": "gbc",
+  "status": "development",
+  "supportedHardware": [
+    "Game Boy Color",
+    "ModRetro Chromatic"
+  ],
+  "changelog": "CHANGELOG.md",
+  "documents": [
+    "README.md",
+    "TESTING.md",
+    "STATUS.md"
+  ],
+  "builds": [
+    {
+      "rom": "dist/development/jam-dayborrow-8ef95e02-a.gbc",
+      "sha256": "8ef95e0224144a0d337f6bca03a3e6c5cf78ddd01edb9ffc5085ed1c50448b9d",
+      "version": "0.1.0",
+      "channel": "development",
+      "tests": "Verified matching GBDK builds and controller replays in PyBoy and the Cabinet core."
+    }
+  ],
+  "genre": [
+    "Wildlife photography puzzle"
+  ],
+  "description": "Borrow tomorrow's daylight one row at a time. A second pulse by the wolf gives three stars if you shoot before it wakes.",
+  "controls": [
+    "D-pad aims. Match dots or bars on the coat.",
+    "Tap B to light a row. Hold for more stars.",
+    "Near the wolf, release after two pulses and shoot fast.",
+    "A takes a print, continues or retries.",
+    "Start begins or restarts a hunt."
+  ],
+  "instructions": "Match the marked fox, hare and owl. Earn seven stars from three prints with nine sun pulses.",
+  "version": "0.1.0",
+  "screenshots": [
+    "cabinet/screenshots/01.png",
+    "cabinet/screenshots/02.png",
+    "cabinet/screenshots/03.png",
+    "cabinet/screenshots/04.png",
+    "cabinet/screenshots/05.png"
+  ],
+  "repository": "https://github.com/chrisbremmer/dayborrow",
+  "tags": [
+    "Game jam"
+  ]
+}
